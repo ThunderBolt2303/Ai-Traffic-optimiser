@@ -45,6 +45,9 @@ class UrbanSyncEngine:
     def stop(self):
         self.running = False
 
+    def get_state(self):
+        return self.state
+
     def _add_log(self, message: str):
         from datetime import datetime
         timestamp = datetime.now().strftime("[%H:%M:%S]")
